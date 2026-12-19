@@ -12,6 +12,7 @@
 - [2026-11-28 · Fairness and Abstraction in Sociotechnical Systems — Andrew D. Selbst 等](weekly/2026-11-28.md)（英文）
 - [2026-12-05 · Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data — Emily M. Bender、Alexander Koller](weekly/2026-12-05.md)（英文）
 - [2026-12-12 · Anatomy of an AI System — Kate Crawford、Vladan Joler](weekly/2026-12-12.md)（英文）
+- [2026-12-19 · Granny and the robots: ethical issues in robot care for the elderly — Amanda Sharkey、Noel Sharkey](weekly/2026-12-19.md)（英文）
 
 ## 归档约定
 
